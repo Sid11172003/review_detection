@@ -1,0 +1,8 @@
+
+review_text,rating,label
+good product,5,0
+fake product,1,1
+excellent quality,5,0
+worst item fake,1,1
+nice and useful,4,0
+bad and terrible,1,1
